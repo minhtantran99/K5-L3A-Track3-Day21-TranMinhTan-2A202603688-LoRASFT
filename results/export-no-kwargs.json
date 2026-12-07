@@ -1,0 +1,30 @@
+{
+ "files": [
+  {
+   "file": "adapted (HF, tr\u01b0\u1edbc export)",
+   "size_mb": null,
+   "pass_k": 0.05,
+   "pass1": 0.3667,
+   "format": null
+  },
+  {
+   "file": "custom-f16.gguf",
+   "size_mb": 1198.2,
+   "pass_k": 0.0,
+   "pass1": 0.0,
+   "format": null
+  },
+  {
+   "file": "custom-Q8_0.gguf",
+   "size_mb": 639.4,
+   "pass_k": 0.0,
+   "pass1": 0.0,
+   "format": null
+  }
+ ],
+ "template_in_gguf": true,
+ "same_task_ids": true,
+ "template_kwargs_sent": false,
+ "track": "free",
+ "bench": "custom_data/dev.jsonl"
+}

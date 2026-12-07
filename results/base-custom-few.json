@@ -1,0 +1,606 @@
+{
+ "contract": "custom",
+ "bench": "custom_data/dev.jsonl",
+ "mode": "few",
+ "model": "Qwen/Qwen3-0.6B",
+ "backend": "hf",
+ "label": "live",
+ "k": 3,
+ "temperature": 0.7,
+ "n_tasks": 20,
+ "task_ids": [
+  "tk-0040",
+  "tk-0041",
+  "tk-0042",
+  "tk-0043",
+  "tk-0090",
+  "tk-0091",
+  "tk-0092",
+  "tk-0093",
+  "tk-0140",
+  "tk-0141",
+  "tk-0142",
+  "tk-0143",
+  "tk-0190",
+  "tk-0191",
+  "tk-0192",
+  "tk-0193",
+  "tk-0240",
+  "tk-0241",
+  "tk-0242",
+  "tk-0243"
+ ],
+ "pass1": 0.1667,
+ "pass_k": 0.15,
+ "mean_score": 0.1667,
+ "format": null,
+ "prompt_tokens_per_call": 563,
+ "tokens_per_solved": 3691,
+ "wall_s": 488.7,
+ "per_task": {
+  "tk-0040": 3,
+  "tk-0041": 3,
+  "tk-0042": 3,
+  "tk-0043": 0,
+  "tk-0090": 0,
+  "tk-0091": 0,
+  "tk-0092": 0,
+  "tk-0093": 0,
+  "tk-0140": 0,
+  "tk-0141": 0,
+  "tk-0142": 1,
+  "tk-0143": 0,
+  "tk-0190": 0,
+  "tk-0191": 0,
+  "tk-0192": 0,
+  "tk-0193": 0,
+  "tk-0240": 0,
+  "tk-0241": 0,
+  "tk-0242": 0,
+  "tk-0243": 0
+ },
+ "n_shots": 4,
+ "trials": [
+  {
+   "task_id": "tk-0040",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 563,
+   "completion_tokens": 54,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"zalo\", \"so_tien_vnd\": 1500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0040",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 563,
+   "completion_tokens": 54,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"zalo\", \"so_tien_vnd\": 1500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0040",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 563,
+   "completion_tokens": 54,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"zalo\", \"so_tien_vnd\": 1500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0041",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 559,
+   "completion_tokens": 47,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"app\", \"so_tien_vnd\": 0, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0041",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 559,
+   "completion_tokens": 47,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"app\", \"so_tien_vnd\": 0, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0041",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 559,
+   "completion_tokens": 47,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"app\", \"so_tien_vnd\": 0, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0042",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 561,
+   "completion_tokens": 54,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"zalo\", \"so_tien_vnd\": 1200000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0042",
+   "trial": 1,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 561,
+   "completion_tokens": 54,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"zalo\", \"so_tien_vnd\": 1200000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0042",
+   "trial": 2,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 561,
+   "completion_tokens": 54,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"zalo\", \"so_tien_vnd\": 1200000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0043",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 564,
+   "completion_tokens": 53,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"cskh\", \"so_tien_vnd\": 150000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0043",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 564,
+   "completion_tokens": 53,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"cskh\", \"so_tien_vnd\": 150000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0043",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 564,
+   "completion_tokens": 53,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"cskh\", \"so_tien_vnd\": 150000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0090",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 560,
+   "completion_tokens": 53,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"zalo\", \"so_tien_vnd\": 150000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0090",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 560,
+   "completion_tokens": 53,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"zalo\", \"so_tien_vnd\": 150000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0090",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 560,
+   "completion_tokens": 53,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"zalo\", \"so_tien_vnd\": 150000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0091",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 560,
+   "completion_tokens": 53,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"cskh\", \"so_tien_vnd\": 150000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0091",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 560,
+   "completion_tokens": 53,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"cskh\", \"so_tien_vnd\": 150000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0091",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 560,
+   "completion_tokens": 53,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"cskh\", \"so_tien_vnd\": 150000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0092",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 566,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"app\", \"so_tien_vnd\": 500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0092",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 566,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"app\", \"so_tien_vnd\": 500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0092",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 566,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"app\", \"so_tien_vnd\": 500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0093",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 564,
+   "completion_tokens": 56,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"tong_dai_chi\", \"so_tien_vnd\": 150000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0093",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 564,
+   "completion_tokens": 57,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"tong_dai_thiem\", \"so_tien_vnd\": 150000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0093",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 564,
+   "completion_tokens": 56,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"tong_dai_chi\", \"so_tien_vnd\": 150000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0140",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 565,
+   "completion_tokens": 53,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"zalo\", \"so_tien_vnd\": 500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0140",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 565,
+   "completion_tokens": 56,
+   "answer": "{\"intent\": \"khieu_nai_tre\", \"kenh\": \"zalo\", \"so_tien_vnd\": 500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0140",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 565,
+   "completion_tokens": 56,
+   "answer": "{\"intent\": \"khieu_nai_tre\", \"kenh\": \"zalo\", \"so_tien_vnd\": 500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0141",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 565,
+   "completion_tokens": 53,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"zalo\", \"so_tien_vnd\": 500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0141",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 565,
+   "completion_tokens": 56,
+   "answer": "{\"intent\": \"khieu_nai_tre\", \"kenh\": \"zalo\", \"so_tien_vnd\": 500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0141",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 565,
+   "completion_tokens": 56,
+   "answer": "{\"intent\": \"khieu_nai_tre\", \"kenh\": \"zalo\", \"so_tien_vnd\": 500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0142",
+   "trial": 0,
+   "score": 1.0,
+   "ok": true,
+   "prompt_tokens": 562,
+   "completion_tokens": 55,
+   "answer": "{\"intent\": \"khieu_nai_tre\", \"kenh\": \"web\", \"so_tien_vnd\": 500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0142",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 562,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"tra_cuu\", \"kenh\": \"web\", \"so_tien_vnd\": 500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0142",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 562,
+   "completion_tokens": 55,
+   "answer": "{\"intent\": \"khieu_nai_tre\", \"kenh\": \"web\", \"so_tien_vnd\": 500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0143",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 563,
+   "completion_tokens": 54,
+   "answer": "{\"intent\": \"khieu_nai_tre\", \"kenh\": \"zalo\", \"so_tien_vnd\": 1200000, \"uu_tien\": \"gap\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0143",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 563,
+   "completion_tokens": 54,
+   "answer": "{\"intent\": \"khieu_nai_tre\", \"kenh\": \"zalo\", \"so_tien_vnd\": 1200000, \"uu_tien\": \"gap\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0143",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 563,
+   "completion_tokens": 54,
+   "answer": "{\"intent\": \"khieu_nai_tre\", \"kenh\": \"zalo\", \"so_tien_vnd\": 1200000, \"uu_tien\": \"gap\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0190",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 561,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 150000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0190",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 561,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 150000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0190",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 561,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 150000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0191",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 561,
+   "completion_tokens": 47,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 0, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0191",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 561,
+   "completion_tokens": 48,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"hotline\", \"so_tien_vnd\": 0, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0191",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 561,
+   "completion_tokens": 48,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"hotline\", \"so_tien_vnd\": 0, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0192",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 562,
+   "completion_tokens": 47,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 0, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0192",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 562,
+   "completion_tokens": 47,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 0, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0192",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 562,
+   "completion_tokens": 47,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 0, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0193",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 566,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 100000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0193",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 566,
+   "completion_tokens": 47,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 0, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}"
+  },
+  {
+   "task_id": "tk-0193",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 566,
+   "completion_tokens": 47,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 0, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0240",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 562,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 250000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0240",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 562,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 250000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0240",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 562,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 250000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0241",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 562,
+   "completion_tokens": 54,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"zalo\", \"so_tien_vnd\": 2000000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0241",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 562,
+   "completion_tokens": 54,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"zalo\", \"so_tien_vnd\": 2000000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0241",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 562,
+   "completion_tokens": 54,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"zalo\", \"so_tien_vnd\": 2000000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0242",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 562,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 250000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0242",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 562,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 250000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0242",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 562,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 250000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0243",
+   "trial": 0,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 570,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0243",
+   "trial": 1,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 570,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  },
+  {
+   "task_id": "tk-0243",
+   "trial": 2,
+   "score": 0.0,
+   "ok": false,
+   "prompt_tokens": 570,
+   "completion_tokens": 52,
+   "answer": "{\"intent\": \"huy_don\", \"kenh\": \"web\", \"so_tien_vnd\": 500000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": true}"
+  }
+ ],
+ "name": "base-custom-few"
+}

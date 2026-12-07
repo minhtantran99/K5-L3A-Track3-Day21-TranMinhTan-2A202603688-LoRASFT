@@ -1,0 +1,36 @@
+{
+ "track": "free",
+ "trained_contract": "custom",
+ "bench": "custom_data/dev.jsonl",
+ "data": "custom_data/train.jsonl",
+ "model": "Qwen/Qwen3-0.6B",
+ "best_base_prompt": "few",
+ "k": 3,
+ "n_items": 20,
+ "shots": 4,
+ "pass_k": {
+  "base_best": 0.15,
+  "adapted": 0.05
+ },
+ "mean_score": {
+  "base_best": 0.1667,
+  "adapted": 0.3667
+ },
+ "tokens_per_solved": {
+  "base_best": 3691,
+  "adapted": 661
+ },
+ "regression": {
+  "contract": "sql",
+  "base": 0.2,
+  "adapted": 0.0,
+  "delta": -0.2
+ },
+ "overlap": {
+  "items": 20,
+  "exact": 0,
+  "near": 0,
+  "same_group": 0,
+  "examples": []
+ }
+}

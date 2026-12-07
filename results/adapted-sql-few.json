@@ -1,0 +1,647 @@
+{
+ "contract": "sql",
+ "mode": "few",
+ "model": "Qwen/Qwen3-0.6B + E:\\LAB21\\K5-L3A-Track3-Day21-TranMinhTan-2A202603688-LoRASFT\\adapters\\tickets-lora",
+ "backend": "hf",
+ "label": "live",
+ "k": 3,
+ "temperature": 0.7,
+ "n_tasks": 20,
+ "task_ids": [
+  "B-0005",
+  "B-0008",
+  "B-0020",
+  "B-0026",
+  "B-0038",
+  "B-0039",
+  "B-0056",
+  "B-0069",
+  "B-0080",
+  "B-0081",
+  "B-0087",
+  "B-0091",
+  "B-0092",
+  "B-0105",
+  "B-0110",
+  "B-0111",
+  "B-0122",
+  "B-0129",
+  "B-0151",
+  "B-0158"
+ ],
+ "pass1": 0.0,
+ "pass_k": 0.0,
+ "format": 0.0,
+ "prompt_tokens_per_call": 471,
+ "tokens_per_solved": null,
+ "wall_s": 352.1,
+ "per_task": {
+  "B-0005": 0,
+  "B-0008": 0,
+  "B-0020": 0,
+  "B-0026": 0,
+  "B-0038": 0,
+  "B-0039": 0,
+  "B-0056": 0,
+  "B-0069": 0,
+  "B-0080": 0,
+  "B-0081": 0,
+  "B-0087": 0,
+  "B-0091": 0,
+  "B-0092": 0,
+  "B-0105": 0,
+  "B-0110": 0,
+  "B-0111": 0,
+  "B-0122": 0,
+  "B-0129": 0,
+  "B-0151": 0,
+  "B-0158": 0
+ },
+ "failures": [
+  [
+   "sai format: cần đúng một khối ```sql```",
+   60
+  ]
+ ],
+ "demo_task_ids": [
+  "B-0235",
+  "B-0254",
+  "B-0433",
+  "B-0303"
+ ],
+ "trials": [
+  {
+   "task_id": "B-0005",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 477,
+   "completion_tokens": 36,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0005",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 477,
+   "completion_tokens": 36,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0005",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 477,
+   "completion_tokens": 36,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0008",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 471,
+   "completion_tokens": 33,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0008",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 471,
+   "completion_tokens": 33,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0008",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 471,
+   "completion_tokens": 26,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0020",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 471,
+   "completion_tokens": 31,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0020",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 471,
+   "completion_tokens": 28,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0020",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 471,
+   "completion_tokens": 31,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0026",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 469,
+   "completion_tokens": 28,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0026",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 469,
+   "completion_tokens": 28,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0026",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 469,
+   "completion_tokens": 28,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0038",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 466,
+   "completion_tokens": 26,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0038",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 466,
+   "completion_tokens": 26,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0038",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 466,
+   "completion_tokens": 26,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0039",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 463,
+   "completion_tokens": 20,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0039",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 463,
+   "completion_tokens": 20,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0039",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 463,
+   "completion_tokens": 19,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0056",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 471,
+   "completion_tokens": 26,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0056",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 471,
+   "completion_tokens": 31,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0056",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 471,
+   "completion_tokens": 28,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0069",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 478,
+   "completion_tokens": 32,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0069",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 478,
+   "completion_tokens": 32,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0069",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 478,
+   "completion_tokens": 32,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0080",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 471,
+   "completion_tokens": 31,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0080",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 471,
+   "completion_tokens": 24,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0080",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 471,
+   "completion_tokens": 24,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0081",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 476,
+   "completion_tokens": 30,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0081",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 476,
+   "completion_tokens": 30,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0081",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 476,
+   "completion_tokens": 30,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0087",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 463,
+   "completion_tokens": 26,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0087",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 463,
+   "completion_tokens": 26,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0087",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 463,
+   "completion_tokens": 26,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0091",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 467,
+   "completion_tokens": 26,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0091",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 467,
+   "completion_tokens": 26,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0091",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 467,
+   "completion_tokens": 26,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0092",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 471,
+   "completion_tokens": 31,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0092",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 471,
+   "completion_tokens": 31,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0092",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 471,
+   "completion_tokens": 31,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0105",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 478,
+   "completion_tokens": 32,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0105",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 478,
+   "completion_tokens": 32,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0105",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 478,
+   "completion_tokens": 32,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0110",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 469,
+   "completion_tokens": 20,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0110",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 469,
+   "completion_tokens": 20,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0110",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 469,
+   "completion_tokens": 20,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0111",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 466,
+   "completion_tokens": 24,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0111",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 466,
+   "completion_tokens": 24,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0111",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 466,
+   "completion_tokens": 24,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0122",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 466,
+   "completion_tokens": 27,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0122",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 466,
+   "completion_tokens": 27,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0122",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 466,
+   "completion_tokens": 27,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0129",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 475,
+   "completion_tokens": 28,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0129",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 475,
+   "completion_tokens": 27,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0129",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 475,
+   "completion_tokens": 30,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0151",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 477,
+   "completion_tokens": 26,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0151",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 477,
+   "completion_tokens": 26,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0151",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 477,
+   "completion_tokens": 26,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0158",
+   "trial": 0,
+   "turns": 1,
+   "prompt_tokens": 466,
+   "completion_tokens": 27,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0158",
+   "trial": 1,
+   "turns": 1,
+   "prompt_tokens": 466,
+   "completion_tokens": 27,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  },
+  {
+   "task_id": "B-0158",
+   "trial": 2,
+   "turns": 1,
+   "prompt_tokens": 466,
+   "completion_tokens": 27,
+   "ok": false,
+   "reason": "sai format: cần đúng một khối ```sql```"
+  }
+ ],
+ "samples": [
+  {
+   "task_id": "B-0005",
+   "user": "Những xe lạnh nào đang rảnh ở DN1 với tải trọng từ 2000 kg trở lên?",
+   "verdict": {
+    "ok": false,
+    "reason": "sai format: cần đúng một khối ```sql```"
+   },
+   "episode": "SELECT vehicles.id FROM vehicles WHERE type = 'reefer' AND capacity_kg >= 2000 AND status = 'available' AND hub = 'DN1';"
+  },
+  {
+   "task_id": "B-0008",
+   "user": "Top 3 khách hàng có nhiều lô nhất (tên và số lô).",
+   "verdict": {
+    "ok": false,
+    "reason": "sai format: cần đúng một khối ```sql```"
+   },
+   "episode": "SELECT name, COUNT(*) AS shipment_count FROM customers JOIN shipments ON customers.id = shipments.customer_id GROUP BY customers.id ORDER BY shipment_count DESC LIMIT 3;"
+  },
+  {
+   "task_id": "B-0020",
+   "user": "3 khách nào gửi nhiều lô nhất? Cho tên và số lượng, giảm dần.",
+   "verdict": {
+    "ok": false,
+    "reason": "sai format: cần đúng một khối ```sql```"
+   },
+   "episode": "SELECT name, COUNT(*) AS count FROM customers JOIN shipments ON customers.id = shipments.customer_id GROUP BY customers.id ORDER BY count DESC LIMIT 1;"
+  }
+ ],
+ "name": "adapted-sql-few",
+ "adapter": "adapters/tickets-lora",
+ "adapter_origin": "student",
+ "evaluation": "live"
+}

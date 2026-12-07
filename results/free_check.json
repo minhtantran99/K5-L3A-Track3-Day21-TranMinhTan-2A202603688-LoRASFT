@@ -1,0 +1,33 @@
+{
+ "track": "free",
+ "data": "custom_data/train.jsonl",
+ "split": null,
+ "mask": "last",
+ "examples": 200,
+ "rows": 200,
+ "tokens": {
+  "n": 200,
+  "p50": 242,
+  "p95": 250,
+  "max": 253
+ },
+ "supervised_share": 0.2139,
+ "skipped": 0,
+ "bench": {
+  "spec": "custom_data/dev.jsonl",
+  "items": 20,
+  "scorers": [
+   "json"
+  ],
+  "episode": false
+ },
+ "overlap": {
+  "items": 20,
+  "exact": 0,
+  "near": 0,
+  "same_group": 0,
+  "examples": []
+ },
+ "row_shown": "tk-0000",
+ "supervised_text": "{\"intent\": \"tra_cuu\", \"kenh\": \"web\", \"so_tien_vnd\": 1200000, \"uu_tien\": \"binh_thuong\", \"can_hoan_tien\": false}<|im_end|>"
+}
